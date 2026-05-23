@@ -27,7 +27,7 @@
     "@bankofai/agent-wallet": "2.3.0",
     "@modelcontextprotocol/sdk": "1.27.1",
     "cors": "2.8.6",
-    "express": "4.22.1",
+    "express": "4.22.2",
     "open": "11.0.0",
     "tronlink-signer": "0.1.1",
     "tronweb": "6.2.2",
